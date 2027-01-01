@@ -49,6 +49,7 @@
  <Param name="MTK_AUDIODSP_SUPPORT" value="no" />
  <Param name="MTK_INCALL_HANDSFREE_DMNR" value="yes" />
  <Param name="MTK_VOW_SUPPORT" value="yes" />
+ <Param name="MTK_VOW_BARGE_IN_SUPPORT" value="yes" />
  <Param name="MTK_VOW_AMAZON_SUPPORT" value="no" />
  <Param name="MTK_VOW_GVA_SUPPORT" value="yes" />
  <Param name="MTK_VOW_DUAL_MIC_SUPPORT" value="no" />

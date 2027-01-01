@@ -22,3 +22,4 @@ libanc_dc_base.so 64
 libwa_rtdof.so 64
 libanc_objdetection.so 64
 libanc_objdetection_impl.so 64
+libcameradecision.so 64

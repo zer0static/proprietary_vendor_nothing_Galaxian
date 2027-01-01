@@ -30,3 +30,16 @@ on post-fs-data
     copy /vendor/etc/nt_performance/nt_sys_overscroller_config.xml /data/nt_performance/nt_sys_overscroller_config.xml
     chown system system /data/nt_performance/nt_sys_overscroller_config.xml
     chmod 0660 /data/nt_performance/nt_sys_overscroller_config.xml
+
+    copy /vendor/etc/nt_performance/nt_ui_booster_config.json /data/nt_performance/nt_ui_booster_config.json
+    chown system system /data/nt_performance/nt_ui_booster_config.json
+    chmod 0660 /data/nt_performance/nt_ui_booster_config.json
+
+    copy /vendor/etc/nt_performance/nt_process_startup_policy_config.xml /data/nt_performance/nt_process_startup_policy_config.xml
+    chown system system /data/nt_performance/nt_process_startup_policy_config.xml
+    chmod 0660 /data/nt_performance/nt_process_startup_policy_config.xml
+
+on property:sys.nt.restart.service.name=*
+    stop ${sys.nt.restart.service.name}
+    exec - root root -- /system/bin/sleep 1
+    start ${sys.nt.restart.service.name}

@@ -11,6 +11,7 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Galaxian/proprietary/system_ext/etc/init/init.vtservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.vtservice.rc \
     vendor/nothing/Galaxian/proprietary/system_ext/etc/init/nt_performance_config.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/nt_performance_config.rc \
     vendor/nothing/Galaxian/proprietary/system_ext/etc/init/nt_performance_init.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/nt_performance_init.rc \
+    vendor/nothing/Galaxian/proprietary/system_ext/etc/init/sltntc.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/sltntc.rc \
     vendor/nothing/Galaxian/proprietary/system_ext/etc/nt_performance/cmd_table.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/nt_performance/cmd_table.xml \
     vendor/nothing/Galaxian/proprietary/system_ext/etc/permissions/advancedSample_camera_extensions.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/advancedSample_camera_extensions.xml \
     vendor/nothing/Galaxian/proprietary/system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.android.hotwordenrollment.common.util.xml \
@@ -19,6 +20,8 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Galaxian/proprietary/system_ext/etc/permissions/google-lens-permissions.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/google-lens-permissions.xml \
     vendor/nothing/Galaxian/proprietary/system_ext/etc/permissions/privapp-permissions-NTCamera.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-NTCamera.xml \
     vendor/nothing/Galaxian/proprietary/system_ext/etc/permissions/privapp-permissions-NothingExperience.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-NothingExperience.xml \
+    vendor/nothing/Galaxian/proprietary/system_ext/etc/sltntc/sltntc.conf:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sltntc/sltntc.conf \
+    vendor/nothing/Galaxian/proprietary/system_ext/etc/sltntc/sltntc_MT6878.conf:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sltntc/sltntc_MT6878.conf \
     vendor/nothing/Galaxian/proprietary/system_ext/etc/sysconfig/com.mediatek.ims.config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/com.mediatek.ims.config.xml \
     vendor/nothing/Galaxian/proprietary/vendor/app/mcRegistry/020f0000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/020f0000000000000000000000000000.drbin \
     vendor/nothing/Galaxian/proprietary/vendor/app/mcRegistry/020f0000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/020f0000000000000000000000000000.tlbin \
@@ -235,14 +238,13 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Galaxian/proprietary/vendor/etc/bh3.dla:$(TARGET_COPY_OUT_VENDOR)/etc/bh3.dla \
     vendor/nothing/Galaxian/proprietary/vendor/etc/camera/AI_Seg_v0.2.29.1_nothing.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/AI_Seg_v0.2.29.1_nothing.bin \
     vendor/nothing/Galaxian/proprietary/vendor/etc/camera/Algomark/AJensonPro-Semibold.otf:$(TARGET_COPY_OUT_VENDOR)/etc/camera/Algomark/AJensonPro-Semibold.otf \
-    vendor/nothing/Galaxian/proprietary/vendor/etc/camera/Arabicfont/NotoNaskhArabic.ttf:$(TARGET_COPY_OUT_VENDOR)/etc/camera/Arabicfont/NotoNaskhArabic.ttf \
     vendor/nothing/Galaxian/proprietary/vendor/etc/camera/CFR_para4_Nothing_23111_UW_v8200-4.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para4_Nothing_23111_UW_v8200-4.bin \
     vendor/nothing/Galaxian/proprietary/vendor/etc/camera/CFR_para4_Nothing_23111_W_v8210-1.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para4_Nothing_23111_W_v8210-1.bin \
     vendor/nothing/Galaxian/proprietary/vendor/etc/camera/CFR_para4_Nothing_23114_W_v8220.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para4_Nothing_23114_W_v8220.bin \
     vendor/nothing/Galaxian/proprietary/vendor/etc/camera/M_Rater_Defect_v1.0.14_arm64_ppl3.model:$(TARGET_COPY_OUT_VENDOR)/etc/camera/M_Rater_Defect_v1.0.14_arm64_ppl3.model \
-    vendor/nothing/Galaxian/proprietary/vendor/etc/camera/Ndotfont/Ndot-55.otf:$(TARGET_COPY_OUT_VENDOR)/etc/camera/Ndotfont/Ndot-55.otf \
+    vendor/nothing/Galaxian/proprietary/vendor/etc/camera/NdotFont/Ndot-55.otf:$(TARGET_COPY_OUT_VENDOR)/etc/camera/NdotFont/Ndot-55.otf \
     vendor/nothing/Galaxian/proprietary/vendor/etc/camera/Robotofont/Roboto-55.ttf:$(TARGET_COPY_OUT_VENDOR)/etc/camera/Robotofont/Roboto-55.ttf \
-    vendor/nothing/Galaxian/proprietary/vendor/etc/camera/SansCJKfont/NotoSansCJK.ttc:$(TARGET_COPY_OUT_VENDOR)/etc/camera/SansCJKfont/NotoSansCJK.ttc \
+    vendor/nothing/Galaxian/proprietary/vendor/etc/camera/SansCJKFont/NotoSansCJK.ttc:$(TARGET_COPY_OUT_VENDOR)/etc/camera/SansCJKFont/NotoSansCJK.ttc \
     vendor/nothing/Galaxian/proprietary/vendor/etc/camera/Vega_Align_occlusion_106_13.17.12_fp16_arm64.model:$(TARGET_COPY_OUT_VENDOR)/etc/camera/Vega_Align_occlusion_106_13.17.12_fp16_arm64.model \
     vendor/nothing/Galaxian/proprietary/vendor/etc/camera/Vega_Align_occlusion_106_13.17.79_fp16_arm64.model:$(TARGET_COPY_OUT_VENDOR)/etc/camera/Vega_Align_occlusion_106_13.17.79_fp16_arm64.model \
     vendor/nothing/Galaxian/proprietary/vendor/etc/camera/Vega_Detect_CommonFace_Gray_4.13.2_fp16_arm64.model:$(TARGET_COPY_OUT_VENDOR)/etc/camera/Vega_Detect_CommonFace_Gray_4.13.2_fp16_arm64.model \
@@ -518,6 +520,7 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Galaxian/proprietary/vendor/etc/init/nfc-service-tms.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nfc-service-tms.rc \
     vendor/nothing/Galaxian/proprietary/vendor/etc/init/nvram_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nvram_daemon.rc \
     vendor/nothing/Galaxian/proprietary/vendor/etc/init/tee.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tee.rc \
+    vendor/nothing/Galaxian/proprietary/vendor/etc/init/thermal-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/thermal-mediatek.rc \
     vendor/nothing/Galaxian/proprietary/vendor/etc/init/trustonic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/trustonic.rc \
     vendor/nothing/Galaxian/proprietary/vendor/etc/init/vendor.mediatek.hardware.mmagent-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mmagent-service.rc \
     vendor/nothing/Galaxian/proprietary/vendor/etc/init/vendor.mediatek.hardware.mmlpq@V1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mmlpq@V1-service.rc \
@@ -525,6 +528,7 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Galaxian/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc \
     vendor/nothing/Galaxian/proprietary/vendor/etc/init/vendor.noth.fingerprint.goodix.config.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.noth.fingerprint.goodix.config.rc \
     vendor/nothing/Galaxian/proprietary/vendor/etc/init/vendor.noth.hardware.camera-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.noth.hardware.camera-service.rc \
+    vendor/nothing/Galaxian/proprietary/vendor/etc/init/vendor.noth.hardware.charge-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.noth.hardware.charge-service.rc \
     vendor/nothing/Galaxian/proprietary/vendor/etc/init/vendor.noth.hardware.sensor.sensor_extension-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.noth.hardware.sensor.sensor_extension-service.rc \
     vendor/nothing/Galaxian/proprietary/vendor/etc/init/vendor.nothing.hardware.biometrics.fingerprint-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.nothing.hardware.biometrics.fingerprint-service.rc \
     vendor/nothing/Galaxian/proprietary/vendor/etc/init/vendor.trustonic.tee@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.trustonic.tee@1.1-service.rc \
@@ -557,6 +561,7 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Galaxian/proprietary/vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy \
     vendor/nothing/Galaxian/proprietary/vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy \
     vendor/nothing/Galaxian/proprietary/vendor/etc/slp_conf:$(TARGET_COPY_OUT_VENDOR)/etc/slp_conf \
+    vendor/nothing/Galaxian/proprietary/vendor/etc/sltntc/sltntc.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sltntc/sltntc.conf \
     vendor/nothing/Galaxian/proprietary/vendor/etc/smartpa_param/tfa98xx_device.bin:$(TARGET_COPY_OUT_VENDOR)/etc/smartpa_param/tfa98xx_device.bin \
     vendor/nothing/Galaxian/proprietary/vendor/etc/smartpa_param/tfa98xx_music.bin:$(TARGET_COPY_OUT_VENDOR)/etc/smartpa_param/tfa98xx_music.bin \
     vendor/nothing/Galaxian/proprietary/vendor/etc/smartpa_param/tfa98xx_ringtone.bin:$(TARGET_COPY_OUT_VENDOR)/etc/smartpa_param/tfa98xx_ringtone.bin \
@@ -609,7 +614,6 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Galaxian/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg
 
 PRODUCT_PACKAGES += \
-    libnelib \
     7816-3-T1 \
     APUWareApusysAidlServer \
     APUWareUtilsAidlServer \
@@ -659,6 +663,7 @@ PRODUCT_PACKAGES += \
     mtkgeofence.default \
     sensors.mediatek.V2.0 \
     sound_trigger.primary.default \
+    thermal_hal \
     vendor.mediatek.hardware.camera.atms_aidl@1.0-impl \
     vendor.mediatek.hardware.camera.bgservice_aidl@1.0-impl \
     vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl \
@@ -758,6 +763,7 @@ PRODUCT_PACKAGES += \
     libcamalgo.utility \
     libcamalgo.vsdofUtil \
     libcamalgo.warp \
+    libcameradecision \
     libcamxextension_night \
     libcarrierconfig \
     libccci_util \
@@ -777,6 +783,7 @@ PRODUCT_PACKAGES += \
     libcodec2_vpp_mi_plugin \
     libcodec2_vpp_qt_plugin \
     libcodec2_vpp_rs_plugin \
+    libcolorful \
     libcomposer_ext \
     libconnfem \
     libcustom_nvram \
@@ -1382,6 +1389,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.videotelephony-V1-ndk-vendor \
     vendor.noth.hardware.camera-V1-ndk \
     vendor.noth.hardware.camera-service-impl \
+    vendor.noth.hardware.charge-V1-ndk \
     vendor.noth.hardware.sensor.sensor_extension-V1-ndk \
     vendor.tms.tmsnfc_aidl-V1-ndk \
     vendor.trustonic.tee.tui@1.0 \
@@ -1443,7 +1451,9 @@ PRODUCT_PACKAGES += \
     mapper.mediatek.xml \
     mtk_lbs_service.xml \
     mtkgnss-batching.xml \
-    vendor.noth.hardware.camera-service.xml \
+    thermal-mediatek.xml \
+    vendor.noth.hardware.camera-service-v1.xml \
+    vendor.noth.hardware.charge-service.xml \
     vendor.noth.hardware.sensor.sensor_extension-service.xml \
     vendor.nothing.hardware.biometrics.fingerprint-service.xml \
     bip_ap \
@@ -1460,6 +1470,7 @@ PRODUCT_PACKAGES += \
     android.hardware.nfc-service-tms \
     android.hardware.secure_element@1.2-service-mediatek \
     android.hardware.security.keymint@3.0-service.trustonic \
+    android.hardware.thermal-service.mediatek \
     android.hardware.graphics.allocator-V2-service-mediatek.mt6878 \
     camerahalserver \
     mtkfusionrild \
@@ -1470,6 +1481,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.nvram-service \
     vendor.mediatek.hardware.pq_aidl-service \
     vendor.noth.hardware.camera-service \
+    vendor.noth.hardware.charge-service \
     vendor.noth.hardware.sensor.sensor_extension-service \
     vendor.nothing.hardware.biometrics.fingerprint-service \
     vendor.trustonic.tee@1.1-service \
@@ -1483,6 +1495,7 @@ PRODUCT_PACKAGES += \
     ntf-service \
     nvram_daemon \
     thermal_core \
+    sltntc \
     vtservice
 
 PRODUCT_PACKAGES += \

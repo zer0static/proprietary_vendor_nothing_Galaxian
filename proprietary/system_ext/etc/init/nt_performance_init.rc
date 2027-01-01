@@ -286,6 +286,9 @@ on late-init
     chmod 0664 /dev/stune/ntcam-algo/tasks
     chmod 0664 /dev/stune/ntcam-algo/cgroup.procs
 
+    # kenneth.wang@system, 2026/05/06 add for [TFT-5395] Dynamic swappiness tuning
+    write /proc/sys/vm/swappiness 100
+
 
 
 on post-fs-data
@@ -293,3 +296,17 @@ on post-fs-data
     ##zhiming.guan@bsp, 2023/04/19, [TFT-443] catch trace and postback when detect app jank
     mkdir /data/local/nt_traces 0777 shell shell
     ##endif NTF_PERF_TRACE
+
+
+
+on property:sys.boot_completed=1
+    write /dev/cpuctl/restricted/cpu.shares 2048
+    write /dev/cpuctl/top-app/cpu.shares 2048
+
+# kenneth.wang@system, 2026/05/06 add for [TFT-5395] Dynamic swappiness tuning
+on property:sys.nmm.swappiness=*
+    write /proc/sys/vm/swappiness ${sys.nmm.swappiness}
+
+on post-fs-data
+    # david.dai@SYSTEM [TFT-5442]pmm collect hprof in /data/misc/heapdumps
+    mkdir /data/misc/heapdumps 0777 system system

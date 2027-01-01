@@ -182,9 +182,9 @@
     <EccEntry Ecc="102" Category="0" Condition="2" Plmn="406 FFF"/>
 
     <!-- BEE-4334, add 100/166/199 for ecc number in Greece begin-->
-    <EccEntry Ecc="100" Category="0" Condition="0" Plmn="202 FFF"/>
-    <EccEntry Ecc="166" Category="0" Condition="0" Plmn="202 FFF"/>
-    <EccEntry Ecc="199" Category="0" Condition="0" Plmn="202 FFF"/>
+    <EccEntry Ecc="100" Category="0" Condition="1" Plmn="202 FFF"/>
+    <EccEntry Ecc="166" Category="0" Condition="1" Plmn="202 FFF"/>
+    <EccEntry Ecc="199" Category="0" Condition="1" Plmn="202 FFF"/>
     <!-- BEE-4334, add 100/166/199 for ecc number in Greece End-->
 
     <!-- BULB-4255 wangke Add for Saudi Arabia begin -->

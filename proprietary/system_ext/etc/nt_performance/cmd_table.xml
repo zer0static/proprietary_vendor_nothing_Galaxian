@@ -231,6 +231,11 @@
         <Entry func="setNtNameThreadAffinity"></Entry>
         <ParamsNum num="0"></ParamsNum>
     </CMD>
+<!-- kswapd affinity -->
+    <CMD name="CMD_KSWAPD_CONTROLL_AFFINITY" id="603">
+        <Entry func="kswapdBindCoreControll"></Entry>
+        <ParamsNum num="2"></ParamsNum>
+    </CMD>
 <!-- freeze -->
     <CMD name="CMD_BACKGROUND_FREEZE" id="700">
         <Entry func="backgroundProcessFreeze"></Entry>

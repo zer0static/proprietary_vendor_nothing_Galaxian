@@ -12,29 +12,6 @@ soong_namespace {
 }
 
 cc_prebuilt_library_shared {
-    name: "libnelib",
-    owner: "nothing",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system/lib64/libnelib.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-}
-
-cc_prebuilt_library_shared {
     name: "7816-3-T1",
     owner: "nothing",
     strip: {
@@ -408,6 +385,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libntcamcommonutils",
                 "libmorpho_RapidEffect",
+                "libcolorful",
                 "librender_lib",
                 "libstmobile_effect",
                 "libffavc",
@@ -1698,6 +1676,34 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "thermal_hal",
+    owner: "nothing",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/thermal_hal.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libhardware",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.camera.atms_aidl@1.0-impl",
     owner: "nothing",
     strip: {
@@ -2045,8 +2051,8 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
-                "liblog",
                 "libm",
+                "liblog",
                 "libc",
             ],
         },
@@ -2256,8 +2262,8 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
-                "liblog",
                 "libm",
+                "liblog",
                 "libc",
             ],
         },
@@ -2330,9 +2336,9 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
+                "libm",
                 "liblog",
                 "libSQLiteModule_VER_ALL",
-                "libm",
                 "libc",
             ],
         },
@@ -2355,10 +2361,10 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
+                "libm",
                 "liblog",
                 "libaaa_afassist_V2",
                 "libSQLiteModule_VER_ALL",
-                "libm",
                 "libc",
             ],
         },
@@ -4402,6 +4408,31 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libcameradecision",
+    owner: "nothing",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libcameradecision.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libcamxextension_night",
     owner: "nothing",
     strip: {
@@ -5084,6 +5115,33 @@ cc_prebuilt_library_shared {
                 "libc",
                 "libm",
                 "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libcolorful",
+    owner: "nothing",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libcolorful.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libEGL",
+                "libGLESv3",
+                "libz",
+                "libm",
+                "libdl",
+                "libc",
             ],
         },
     },
@@ -7755,22 +7813,17 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libntcamallocator.so",
             ],
             shared_libs: [
+                "libui_shim",
                 "libc++",
                 "libcutils",
                 "liblog",
                 "libsync",
                 "libcamera_metadata",
                 "libutils",
-                "android.hardware.graphics.allocator-V2-ndk",
                 "libbinder_ndk",
                 "libntcamcommonutils",
                 "libgralloctypes",
-                "libhidlbase",
-                "android.hardware.graphics.allocator@4.0",
-                "android.hardware.graphics.mapper@4.0",
-                "android.hardware.graphics.common@1.0",
-                "android.hardware.graphics.common@1.1",
-                "android.hardware.graphics.common@1.2",
+                "libui",
                 "libc",
                 "libm",
                 "libdl",
@@ -7800,6 +7853,8 @@ cc_prebuilt_library_shared {
                 "libsync",
                 "libz",
                 "libntf",
+                "libutils",
+                "libutilscallstack",
                 "libc",
                 "libm",
                 "libdl",
@@ -7837,9 +7892,8 @@ cc_prebuilt_library_shared {
                 "libntcamallocator",
                 "libdmabufheap",
                 "libntf",
+                "libjsoncpp",
                 "android.hardware.graphics.mapper@4.0",
-                "android.hardware.graphics.allocator-V2-ndk",
-                "libbinder_ndk",
                 "libc",
                 "libm",
                 "libdl",
@@ -7913,6 +7967,7 @@ cc_prebuilt_library_shared {
                 "libprotobuf-cpp-full-21.7",
                 "libntcampipepb",
                 "libhardware_legacy",
+                "libjsoncpp",
                 "libntcamera2ndk_vendor_v2",
                 "libc",
                 "libm",
@@ -8023,6 +8078,7 @@ cc_prebuilt_library_shared {
                 "libcamera_metadata",
                 "libutils",
                 "libntcamcommonutils",
+                "libntcamextened",
                 "libntcammetadata",
                 "libc",
                 "libm",
@@ -8109,6 +8165,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libEGL",
                 "libGLESv3",
+                "libntcamyuv",
                 "libc++",
                 "libc",
                 "libm",
@@ -8331,8 +8388,8 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libm",
-                "libc",
                 "libdl",
+                "libc",
             ],
         },
     },
@@ -10453,9 +10510,9 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
+                "libm",
                 "liblog",
                 "libSQLiteModule_VER_ALL",
-                "libm",
                 "libc",
             ],
         },
@@ -10629,9 +10686,9 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
+                "libm",
                 "liblog",
                 "libSQLiteModule_VER_ALL",
-                "libm",
                 "libc",
             ],
         },
@@ -11085,6 +11142,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
+                "liblog",
                 "libm",
                 "libc",
             ],
@@ -11374,10 +11432,10 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
+                "libm",
                 "liblog",
                 "libaaa_toneutil",
                 "libSQLiteModule_VER_ALL",
-                "libm",
                 "libc",
             ],
         },
@@ -24737,6 +24795,31 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "vendor.noth.hardware.charge-V1-ndk",
+    owner: "nothing",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.noth.hardware.charge-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "vendor.noth.hardware.sensor.sensor_extension-V1-ndk",
     owner: "nothing",
     strip: {
@@ -24972,6 +25055,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libsf_cpupolicy",
                 "libged_sys",
+                "libbase",
                 "libhardware",
                 "libcutils",
                 "libutils",
@@ -25136,11 +25220,9 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libmtk_vt_service.so",
             ],
             shared_libs: [
-                "libandroid_runtime",
                 "libbinder",
                 "libutils",
                 "libcutils",
-                "libnativehelper",
                 "libui",
                 "libgui",
                 "libmedia",
@@ -25256,7 +25338,7 @@ cc_prebuilt_library_shared {
                 "libandroid_runtime",
                 "libnativehelper",
                 "libhidlbase",
-
+                "libaudiofoundation_system",
                 "libbinder",
                 "libbinder_ndk",
                 "libui",
@@ -25276,7 +25358,6 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     prefer: true,
-    check_elf_files: false,
     system_ext_specific: true,
 }
 
@@ -25349,13 +25430,13 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libsink-mtk.so",
             ],
             shared_libs: [
+				"libgui_shim_mtk",
                 "libaudioclient_shim",
                 "libbinder",
                 "libcutils",
                 "libgui",
                 "libmedia",
                 "libstagefright",
-                "libstagefright_surface_utils",
                 "libstagefright_foundation",
                 "libui",
                 "libutils",
@@ -25439,6 +25520,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libion",
                 "android.hardware.graphics.bufferqueue@2.0",
+                "aconfig_libgui_flags_c_lib",
                 "libc++",
                 "libc",
                 "libm",
@@ -25931,9 +26013,27 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "vendor.noth.hardware.camera-service.xml",
+    name: "thermal-mediatek.xml",
     owner: "nothing",
-    src: "proprietary/vendor/etc/vintf/manifest/vendor.noth.hardware.camera-service.xml",
+    src: "proprietary/vendor/etc/vintf/manifest/thermal-mediatek.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "vendor.noth.hardware.camera-service-v1.xml",
+    owner: "nothing",
+    src: "proprietary/vendor/etc/vintf/manifest/vendor.noth.hardware.camera-service-v1.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "vendor.noth.hardware.charge-service.xml",
+    owner: "nothing",
+    src: "proprietary/vendor/etc/vintf/manifest/vendor.noth.hardware.charge-service.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -26405,6 +26505,38 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
+    name: "android.hardware.thermal-service.mediatek",
+    owner: "nothing",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/android.hardware.thermal-service.mediatek",
+            ],
+            shared_libs: [
+                "libbase",
+                "libbinder_ndk",
+                "android.hardware.thermal-V1-ndk",
+                "libc",
+                "liblog",
+                "libcutils",
+                "libutils",
+                "libhardware",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
     name: "android.hardware.graphics.allocator-V2-service-mediatek.mt6878",
     owner: "nothing",
     target: {
@@ -26741,6 +26873,37 @@ cc_prebuilt_binary {
                 "libbinder_ndk",
                 "vendor.noth.hardware.camera-service-impl",
                 "vendor.noth.hardware.camera-V1-ndk",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "vendor.noth.hardware.charge-service",
+    owner: "nothing",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/vendor.noth.hardware.charge-service",
+            ],
+            shared_libs: [
+                "libbase",
+                "libbinder_ndk",
+                "libutils",
+                "liblog",
+                "libcutils",
+                "vendor.noth.hardware.charge-V1-ndk",
+                "libc++",
                 "libc",
                 "libm",
                 "libdl",
@@ -27143,6 +27306,41 @@ cc_prebuilt_binary {
     },
     prefer: true,
     soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "sltntc",
+    owner: "nothing",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/bin/sltntc",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libcrypto",
+                "libbinder",
+                "libutils",
+                "libhidlbase",
+                "libhidltransport",
+                "libhwbinder",
+                "libbase",
+                "android.hardware.health-V2-ndk",
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    system_ext_specific: true,
 }
 
 cc_prebuilt_binary {
